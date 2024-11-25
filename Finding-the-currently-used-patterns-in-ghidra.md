@@ -101,8 +101,8 @@ The following instructions apply to both functions.
 
 ## Pattern Guidelines
 
-1. **Be concise**: Patterns should be as short as possible while uniquely identifying the required memory address.
-2. **Use placeholders**: Replace variable bytes (e.g., addresses, offsets, or values that change between updates) with placeholders.  
+1. Patterns should be as short as possible while uniquely identifying the required memory address.
+2. Replace variable bytes (e.g., addresses, offsets, or values that change between updates) with placeholders.  
 
 ### How to Identify Placeholder Locations
 - Look for bytes or values that change across versions. Common candidates include:
