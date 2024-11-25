@@ -113,4 +113,4 @@ The following instructions apply to both functions.
   Original: `48 8B 05 34 12 00 00`  
   With placeholder: `48 8B 05 ? ? ? ?`
 
-3. **Test**: Ensure the pattern still matches after adding placeholders and remains unique to the desired location.
+3. **Test**: Ensure the pattern still matches after adding placeholders and remains unique to the desired location. Sometimes Ghidra gets a little confused, if there are too many placeholders.
