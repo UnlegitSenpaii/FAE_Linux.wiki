@@ -58,20 +58,18 @@ The following instructions apply to both functions.
 
 ### `PlayerData::PlayerData`
 
-1. Use placeholders, as this pattern is prone to frequent changes with updates.
+1. Look for references to the string `"achievements.dat"`. Locate the one associated with `PlayerData`.
 
-2. Look for references to the string `"achievements.dat"`. Locate the one associated with `PlayerData`.
+2. In the assembly view, identify the `MOV` instruction related to this reference.  
 
-3. In the assembly view, identify the `MOV` instruction related to this reference.  
-
-4. Following the `MOV`, locate the `CMOVNZ` instruction. This likely implements the following logic:  
+3. Following the `MOV`, locate the `CMOVNZ` instruction. This likely implements the following logic:  
    ```cpp
    std::string achievementSaveFile = "achievements.dat";
    if (!isVanilla())
        achievementSaveFile = "achievements-modded.dat";
    ```
 
-5. We plan to modify the logic as follows:  
+4. We plan to modify the logic as follows:  
    ```cpp
    std::string achievementSaveFile = "achievements.dat";
    if (isVanilla())
@@ -81,10 +79,10 @@ The following instructions apply to both functions.
    This swaps the conditional behavior.  
    _Note: This approach is not ideal, but it is what it is._
 
-6. Identify the corresponding pattern in the assembly view. Ignore the `48 0f` prefix.  
+5. Identify the corresponding pattern in the assembly view. Ignore the `48 0f` prefix.  
    ![grafik](https://github.com/user-attachments/assets/60768c49-5725-4844-9755-60209a2db421)
 
-7. Follow the steps in [Getting a Pattern](https://github.com/UnlegitSenpaii/FAE_Linux/wiki/_new#getting-a-pattern).
+6. Follow the steps in [Getting a Pattern](https://github.com/UnlegitSenpaii/FAE_Linux/wiki/_new#getting-a-pattern). **Use placeholders, as this pattern is prone to frequent changes with updates.**
 
 ---
 
