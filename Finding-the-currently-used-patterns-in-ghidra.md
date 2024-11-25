@@ -48,9 +48,9 @@ The following instructions apply to both functions.
 
 1. Select the entire `if` statement and note both `JZ` instructions since we will be patching both of them.  
    ![grafik](https://github.com/user-attachments/assets/711938d1-637e-443a-99c8-e940836193f4)
-
-2. Double-check that one of these jumps might be unnecessary. It’s likely related to the _console command used_ check.  
    ![grafik](https://github.com/user-attachments/assets/7a6fd565-aa6b-4046-8589-5f38e4b24d4b)
+
+   Note: One of these might be related to the _console command used_ check and unnecessary.  
 
 3. Follow the steps in [Getting a Pattern](https://github.com/UnlegitSenpaii/FAE_Linux/wiki/_new#getting-a-pattern).
 
