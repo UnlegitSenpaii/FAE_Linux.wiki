@@ -1,5 +1,7 @@
 Welcome to the FAE_Linux wiki!
 
+# Wiki Pages
+
 ## Reverse Engineering
 
 ### [Finding the patterns in Ghidra](https://github.com/UnlegitSenpaii/FAE_Linux/wiki/Finding-the-currently-used-patterns-in-ghidra)
