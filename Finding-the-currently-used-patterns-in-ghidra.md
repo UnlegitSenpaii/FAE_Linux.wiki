@@ -17,7 +17,7 @@ The following instructions apply to both functions.
    The loop should resemble the following: <br> 
    ![grafik](https://github.com/user-attachments/assets/7b29e728-50dd-494c-bfcf-da05296a77ed)
 
-7. Follow the steps in [Getting a Pattern](https://github.com/UnlegitSenpaii/FAE_Linux/wiki/_new#getting-a-pattern).
+7. Follow the steps in [Getting a Pattern](https://github.com/UnlegitSenpaii/FAE_Linux/wiki/Finding-the-currently-used-patterns-in-ghidra#getting-a-pattern).
 
 ---
 
@@ -30,7 +30,7 @@ The following instructions apply to both functions.
     
    ![grafik](https://github.com/user-attachments/assets/4388c090-e693-4a22-b9b5-a922024d8760)
 
-3. Follow the steps in [Getting a Pattern](https://github.com/UnlegitSenpaii/FAE_Linux/wiki/_new#getting-a-pattern).
+3. Follow the steps in [Getting a Pattern](https://github.com/UnlegitSenpaii/FAE_Linux/wiki/Finding-the-currently-used-patterns-in-ghidra#getting-a-pattern).
 
 ---
 
@@ -40,7 +40,7 @@ The following instructions apply to both functions.
 2. Find the `JZ` Instruction by highlighting the `if` statement and checking the assembly view.
    ![grafik](https://github.com/user-attachments/assets/54092f60-3bf1-41b1-8d34-e7371c6198bb)
 
-3. Follow the steps in [Getting a Pattern](https://github.com/UnlegitSenpaii/FAE_Linux/wiki/_new#getting-a-pattern). Ensure the pattern matches both functions. If it doesn't, use placeholders where applicable. If placeholders still don't work, split them into separate patterns.  
+3. Follow the steps in [Getting a Pattern](https://github.com/UnlegitSenpaii/FAE_Linux/wiki/Finding-the-currently-used-patterns-in-ghidra#getting-a-pattern). Ensure the pattern matches both functions. If it doesn't, use placeholders where applicable. If placeholders still don't work, split them into separate patterns.  
 
 ---
 
@@ -52,7 +52,7 @@ The following instructions apply to both functions.
 
    Note: One of these might be related to the _console command used_ check and unnecessary.  
 
-3. Follow the steps in [Getting a Pattern](https://github.com/UnlegitSenpaii/FAE_Linux/wiki/_new#getting-a-pattern).
+3. Follow the steps in [Getting a Pattern](https://github.com/UnlegitSenpaii/FAE_Linux/wiki/Finding-the-currently-used-patterns-in-ghidra#getting-a-pattern).
 
 ---
 
@@ -82,7 +82,7 @@ The following instructions apply to both functions.
 5. Identify the corresponding pattern in the assembly view. Ignore the `48 0f` prefix.  
    ![grafik](https://github.com/user-attachments/assets/60768c49-5725-4844-9755-60209a2db421)
 
-6. Follow the steps in [Getting a Pattern](https://github.com/UnlegitSenpaii/FAE_Linux/wiki/_new#getting-a-pattern). **Use placeholders, as this pattern is prone to frequent changes with updates.**
+6. Follow the steps in [Getting a Pattern](https://github.com/UnlegitSenpaii/FAE_Linux/wiki/Finding-the-currently-used-patterns-in-ghidra#getting-a-pattern). **Use placeholders, as this pattern is prone to frequent changes with updates.**
 
 ---
 
@@ -95,7 +95,7 @@ The following instructions apply to both functions.
    ![grafik](https://github.com/user-attachments/assets/1d917bd7-2c49-46cb-8568-6fe2f28ef261)
 
 4. Copy the relevant pattern and search the program memory to ensure it only points to the intended location (e.g., the `for` loop).  
-5. Follow the [Pattern Guidelines](https://github.com/UnlegitSenpaii/FAE_Linux/wiki/_new#pattern-guidelines).
+5. Follow the [Pattern Guidelines](https://github.com/UnlegitSenpaii/FAE_Linux/wiki/Finding-the-currently-used-patterns-in-ghidra#pattern-guidelines).
 
 ---
 
