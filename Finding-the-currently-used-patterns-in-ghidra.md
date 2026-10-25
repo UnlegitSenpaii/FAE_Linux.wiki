@@ -11,7 +11,7 @@ Before starting, make sure the following points apply:
 The following instructions apply to both functions.
 
 1. Open the relevant function in the function tree.
-2. Look for a `for` loop that starts at `global + 0x150` and ends at `(global + 0x150)[1]`.
+2. Look for a `for` loop that starts at `global + 0x150` and ends at `(global + 0x150)[1]`. (0x150 changed to 0x160 a while ago)
 3. Double-check that the loop only iterates and checks for null values. If it performs any additional actions, modifying it might break functionality.  
 
    The loop should resemble the following: <br> 
